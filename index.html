@@ -202,21 +202,41 @@ footer button{background:none;border:0;color:#d32b1f;font-family:inherit;font-si
 </style>
 <style>
 /* ---- DEPLOY ONLY: not part of the design, safe to delete ---- */
-body{background:#080807;display:flex;justify-content:center;align-items:flex-start;min-height:100vh;margin:0}
-.site{width:100%;max-width:700px}
-@media(min-width:740px){.site{margin:14px 0;border-radius:14px}}
+body{background:#080807;margin:0;display:block}
+.site{width:100%;max-width:none;border-radius:0}
+
+/* text stays readable in a centred column, page itself is fluid */
+.sec > *{max-width:720px;margin-left:auto;margin-right:auto}
+.letter > *{max-width:720px;margin-left:auto;margin-right:auto}
+.masthead h1{max-width:1000px;margin:0 auto}
+.masthead span{max-width:720px;margin-left:auto;margin-right:auto}
+
+/* wider blocks get more room than the text */
+.product{max-width:900px}
+.stats{max-width:1100px;margin-left:auto;margin-right:auto;border-left:1px solid #2a2724;border-right:1px solid #2a2724}
+
+/* hero runs edge to edge and grows with the window */
+.poster{margin:0;border-left:0;border-right:0}
+.caption{max-width:720px;margin:0 auto}
+@media(min-width:900px){.sky{height:520px}}
+@media(min-width:1400px){.sky{height:640px}}
+
+.top,.nav{padding-left:28px;padding-right:28px}
+footer{max-width:1200px;margin:0 auto}
+
 .overlay{position:fixed;inset:0;height:auto;overflow:auto}
+
 @media(max-width:560px){
   .product{grid-template-columns:1fr}
-  .stats{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr;border-left:0;border-right:0}
   .stat{border-right:0;border-bottom:1px solid #2a2724}
   h2{font-size:30px}
   .masthead h1{font-size:34px}
   .masthead{padding:26px 16px 22px}
   .viewers{display:none}
-  footer{flex-direction:column}
-  .poster{margin:12px 12px 0}
+  footer{flex-direction:column;padding-left:16px;padding-right:16px}
   .sec{padding:30px 16px}
+  .top,.nav{padding-left:16px;padding-right:16px}
 }
 /* ---- end deploy only ---- */
 </style>
