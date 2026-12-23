@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Order of the Empty Hands — climbtoheaven.org</title>
+<meta name="description" content="You will never climb to heaven with your hands full of penis. The Order of the Empty Hands.">
+<meta name="theme-color" content="#0b0b0b">
+<meta property="og:title" content="The Order of the Empty Hands">
+<meta property="og:description" content="You will never climb to heaven with your hands full of penis.">
+<meta property="og:image" content="https://climbtoheaven.org/assets/handsfull.png">
+<meta property="og:url" content="https://climbtoheaven.org/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#080807;display:flex;justify-content:center;align-items:flex-start;min-height:100vh}
+.site{width:100%;max-width:700px;background:#0b0b0b;color:#f4f0e6;font-family:'Space Mono',ui-monospace,monospace;overflow:hidden;position:relative}
+.anton{font-family:'Anton',Impact,sans-serif;font-weight:400;letter-spacing:-.01em;text-transform:uppercase}
+a{color:inherit;text-decoration:none}
+.hide{display:none!important}
+
+.top{display:flex;justify-content:space-between;align-items:center;padding:8px 20px;font-size:9px;letter-spacing:.18em;color:#6d665f;border-bottom:1px solid #1c1a19;background:#080807}
+.top b{color:#d32b1f}
+.ticker{background:#1a1716;color:#d32b1f;overflow:hidden;white-space:nowrap;padding:6px 0;font-size:10px;font-weight:700;letter-spacing:.18em;border-bottom:1px solid #2a2724}
+.ticker div{display:inline-block;animation:slide 30s linear infinite}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid #2a2724}
+.brand{font-size:13px;letter-spacing:.22em;font-weight:700}
+.brand span{color:#d32b1f}
+.navr{display:flex;align-items:center;gap:12px}
+.viewers{font-size:9px;letter-spacing:.12em;color:#8a8279;display:flex;align-items:center;gap:5px}
+.dot{width:6px;height:6px;border-radius:50%;background:#4cc26a;animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.bag{background:none;border:1px solid #3a3532;color:#f4f0e6;font-family:inherit;font-size:10px;font-weight:700;letter-spacing:.12em;padding:8px 12px;cursor:pointer;border-radius:2px}
+.bag:hover{background:#f4f0e6;color:#0b0b0b}
+
+.cart{display:none;background:#151312;border-bottom:1px solid #2a2724;padding:18px 20px}
+.cart.open{display:block}
+.cart-head{display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:.16em;margin-bottom:12px}
+.cart-head button{background:none;border:0;color:#8a8279;font-family:inherit;font-size:11px;cursor:pointer}
+.cart-row{display:flex;justify-content:space-between;font-size:12px;padding:10px 0;border-bottom:1px solid #2a2724;gap:14px}
+.ship{font-size:9px;color:#8a8279;margin:12px 0 4px;letter-spacing:.06em}
+.shipbar{height:6px;background:#000;border:1px solid #2a2724;margin-bottom:14px}
+.shipbar i{display:block;height:100%;background:#4cc26a;width:0;transition:width .3s}
+.cart-foot{display:flex;justify-content:space-between;padding:12px 0;font-size:13px}
+.cart-foot b{font-size:16px}
+.checkout{width:100%;background:#d32b1f;color:#fff;border:0;font-family:inherit;font-weight:700;letter-spacing:.16em;font-size:11px;padding:13px;cursor:pointer;border-radius:2px}
+.checkout:hover{background:#f4f0e6;color:#0b0b0b}
+.cart-empty{font-size:12px;color:#8a8279;padding:8px 0}
+
+.poster{margin:18px 20px 0;border:1px solid #2a2724;position:relative;overflow:hidden;background:#7fbbe4}
+.sky{position:relative;height:340px;background:linear-gradient(#59a9de 0%,#8fc6ea 55%,#c9e2f2 100%);overflow:hidden}
+.sky svg{position:absolute;inset:0;width:100%;height:100%}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity .4s}
+.hero-img.loaded{opacity:1}
+.stamp{position:absolute;left:16px;top:16px;width:84px;height:84px;border-radius:50%;border:4px solid #d32b1f;color:#d32b1f;display:grid;place-items:center;text-align:center;transform:rotate(-9deg);font-size:11px;line-height:.95;padding:10px;background:rgba(255,255,255,.55);z-index:3}
+.stamp span{display:block;font-size:6px;letter-spacing:.12em;margin-top:4px}
+.toast{position:absolute;right:16px;bottom:16px;background:#fff;color:#0b0b0b;font-size:10px;line-height:1.4;padding:9px 12px;border-radius:2px;max-width:210px;z-index:4;opacity:0;transform:translateY(6px);transition:.35s}
+.toast.on{opacity:1;transform:none}
+.toast b{display:block;font-size:8px;letter-spacing:.12em;color:#d32b1f;margin-bottom:2px}
+.caption{font-size:9px;letter-spacing:.2em;color:#6d665f;padding:9px 20px 0}
+
+.sec{padding:38px 20px}
+.ch{font-size:9px;letter-spacing:.3em;color:#d32b1f;margin-bottom:10px}
+h2{font-size:36px;line-height:.92;margin-bottom:14px}
+p{font-size:13px;line-height:1.75;color:#c9c2b8}
+p+p{margin-top:12px}
+.hr{height:1px;background:#2a2724}
+.sigil{width:44px;height:44px;margin-bottom:14px}
+
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #2a2724;border-bottom:1px solid #2a2724}
+.stat{padding:20px 18px;border-right:1px solid #2a2724}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:24px;font-family:'Anton',Impact,sans-serif;color:#d32b1f}
+.stat i{font-style:normal;font-size:9px;letter-spacing:.16em;color:#8a8279;display:block;margin-top:6px;line-height:1.5}
+
+.tenets{list-style:none;counter-reset:t}
+.tenets li{counter-increment:t;display:flex;gap:14px;padding:13px 0;border-bottom:1px solid #1c1a19;font-size:12px;line-height:1.6;color:#c9c2b8}
+.tenets li:before{content:counter(t,upper-roman);font-family:'Anton',Impact,sans-serif;color:#d32b1f;font-size:13px;min-width:22px}
+
+.verse{border-left:2px solid #d32b1f;padding:4px 0 4px 16px;margin:20px 0 0;font-size:13px;line-height:1.8;color:#e6e0d6;font-style:italic}
+.verse cite{display:block;font-style:normal;font-size:9px;letter-spacing:.18em;color:#6d665f;margin-top:8px}
+
+.rankbox{border:1px solid #2a2724;padding:20px;background:#111}
+.ranknow{font-size:9px;letter-spacing:.2em;color:#8a8279}
+.rankname{font-family:'Anton',Impact,sans-serif;font-size:32px;color:#f4f0e6;line-height:1;margin:6px 0}
+.rankdays{font-size:11px;color:#8a8279}
+.rankdays b{color:#d32b1f}
+.ladderlist{list-style:none;margin-top:16px;font-size:10px;letter-spacing:.12em;color:#4b4540}
+.ladderlist li{padding:6px 0;border-bottom:1px solid #1c1a19;display:flex;justify-content:space-between}
+.ladderlist li.on{color:#d32b1f;font-weight:700}
+.fell{margin-top:14px;width:100%;background:none;border:1px solid #d32b1f;color:#d32b1f;font-family:inherit;font-size:10px;font-weight:700;letter-spacing:.16em;padding:11px;cursor:pointer;border-radius:2px}
+.fell:hover{background:#d32b1f;color:#fff}
+
+.today{border:1px solid #2a2724;padding:20px;background:linear-gradient(160deg,#151211,#0b0b0b)}
+.today .lbl{font-size:9px;letter-spacing:.24em;color:#8a8279}
+.today .txt{font-family:'Anton',Impact,sans-serif;font-size:22px;line-height:1.05;margin:10px 0;text-transform:uppercase}
+.today .sub{font-size:10px;color:#6d665f;letter-spacing:.06em}
+
+.vow{border:1px solid #d32b1f;padding:22px;background:#150e0d;text-align:center}
+.vow p{font-size:13px;color:#e6e0d6;font-style:italic;line-height:1.9}
+.vow button{margin-top:16px;background:#d32b1f;color:#fff;border:0;font-family:inherit;font-weight:700;letter-spacing:.18em;font-size:11px;padding:13px 24px;cursor:pointer;border-radius:2px}
+.vow button:hover{background:#f4f0e6;color:#0b0b0b}
+.vow small{display:block;margin-top:10px;font-size:9px;letter-spacing:.14em;color:#8a8279}
+
+.cert{margin-top:16px;border:1px dashed #3a3532;padding:16px;text-align:left;display:flex;gap:14px;align-items:center}
+.cert .seal{width:52px;height:52px;flex:0 0 52px;border-radius:50%;border:2px solid #d32b1f;display:grid;place-items:center;color:#d32b1f;font-family:'Anton',Impact,sans-serif;font-size:8px;text-align:center;line-height:1}
+.cert b{display:block;font-family:'Anton',Impact,sans-serif;font-size:16px}
+.cert span{font-size:9px;letter-spacing:.14em;color:#6d665f;display:block;margin-top:3px}
+
+.conf{display:flex;gap:8px;margin-bottom:14px}
+.conf input{flex:1;background:#000;border:1px solid #2a2724;color:#f4f0e6;font-family:inherit;font-size:11px;padding:11px;border-radius:2px}
+.conf button{background:#f4f0e6;color:#0b0b0b;border:0;font-family:inherit;font-weight:700;font-size:10px;letter-spacing:.14em;padding:0 16px;cursor:pointer;border-radius:2px}
+.wall{list-style:none}
+.wall li{font-size:11px;color:#c9c2b8;padding:10px 0;border-bottom:1px solid #1c1a19;line-height:1.6}
+.wall li em{display:block;font-style:normal;font-size:8px;letter-spacing:.14em;color:#4b4540;margin-top:4px}
+
+.pwallhead{display:flex;justify-content:space-between;align-items:center;margin:26px 0 4px;font-size:9px;letter-spacing:.24em;color:#8a8279}
+.pwallhead b{color:#d32b1f;display:flex;align-items:center;gap:6px}
+.pwallhead b i{width:6px;height:6px;border-radius:50%;background:#d32b1f;animation:pulse 1.6s infinite}
+.pwall{list-style:none;border-top:1px solid #1c1a19}
+.pwall li{font-size:11px;color:#c9c2b8;padding:11px 0;border-bottom:1px solid #1c1a19;line-height:1.6;animation:fade .5s}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.pwall li em{display:block;font-style:normal;font-size:8px;letter-spacing:.14em;color:#4b4540;margin-top:5px}
+.pwall li em b{color:#8a8279}
+
+.heresy{border:1px solid #2a2724}
+.heresy div{padding:13px 16px;border-bottom:1px solid #1c1a19;font-size:11px;line-height:1.6}
+.heresy div:last-child{border-bottom:0}
+.heresy b{display:block;color:#8a8279;font-size:9px;letter-spacing:.14em;margin-bottom:4px}
+.heresy span{color:#c9c2b8}
+
+.product{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.shot{border:1px solid #2a2724;background:#e8e2d6;padding:10px;border-radius:3px}
+.shirtimg{width:100%;aspect-ratio:1/1.05;object-fit:contain;display:block}
+.price{font-family:'Anton',Impact,sans-serif;font-size:24px;color:#f4f0e6;margin:2px 0 10px}
+.sizes{display:flex;gap:6px;margin:0 0 14px}
+.sizes button{width:36px;height:36px;background:none;border:1px solid #2a2724;color:#f4f0e6;font-family:inherit;font-size:11px;cursor:pointer;border-radius:2px}
+.sizes button.on{background:#f4f0e6;color:#0b0b0b;border-color:#f4f0e6}
+.add{width:100%;background:#d32b1f;color:#fff;border:0;padding:14px;font-family:inherit;font-weight:700;letter-spacing:.16em;font-size:11px;cursor:pointer;border-radius:2px}
+.add:hover{background:#f4f0e6;color:#0b0b0b}
+.note{font-size:10px;color:#6d665f;line-height:1.6;margin-top:10px}
+
+.comm{background:#12100f;border-top:1px solid #2a2724;border-bottom:1px solid #2a2724}
+.rules{list-style:none;margin-top:16px}
+.rules li{display:flex;gap:12px;font-size:12px;line-height:1.6;color:#c9c2b8;padding:11px 0;border-bottom:1px solid #2a2724}
+.rules li b{color:#d32b1f;font-family:'Anton',Impact,sans-serif;font-size:14px;min-width:20px}
+.cap{font-size:9px;letter-spacing:.1em;color:#f0a71f;margin-top:16px}
+.capbar{height:7px;background:#000;border:1px solid #2a2724;margin-top:8px}
+.capbar i{display:block;height:100%;background:linear-gradient(90deg,#f0a71f,#d32b1f);width:90%}
+.join{display:inline-block;margin-top:14px;border:1px solid #d32b1f;color:#d32b1f;padding:11px 18px;font-size:10px;letter-spacing:.18em;font-weight:700;border-radius:2px}
+.join:hover{background:#d32b1f;color:#fff}
+
+.ranklore dl{margin-top:6px}
+.ranklore dt{font-family:'Anton',Impact,sans-serif;font-size:16px;letter-spacing:.02em;padding-top:16px;border-top:1px solid #1c1a19;margin-top:16px}
+.ranklore dt span{font-family:'Space Mono',monospace;font-size:9px;letter-spacing:.16em;color:#6d665f;margin-left:8px}
+.ranklore dd{font-size:11px;line-height:1.7;color:#8a8279;margin-top:6px}
+
+.quotes{display:grid;gap:12px}
+.q{border-left:2px solid #d32b1f;padding:2px 0 2px 14px}
+.q p{font-size:12px;color:#e6e0d6;font-style:italic}
+.q i{font-style:normal;font-size:9px;letter-spacing:.14em;color:#6d665f;display:block;margin-top:8px}
+
+.letter{background:#12100f;border-top:1px solid #2a2724;border-bottom:1px solid #2a2724;padding:32px 20px}
+.letter p{font-size:12px;color:#c9c2b8;line-height:1.9}
+.sig{font-family:'Anton',Impact,sans-serif;font-size:20px;margin-top:16px;color:#f4f0e6}
+.sig span{display:block;font-family:'Space Mono',monospace;font-size:8px;letter-spacing:.18em;color:#6d665f;margin-top:4px}
+
+.faq details{border-bottom:1px solid #2a2724;padding:14px 0}
+.faq summary{cursor:pointer;font-size:12px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:#d32b1f;font-size:14px}
+.faq details[open] summary:after{content:"–"}
+.faq p{font-size:11px;color:#8a8279;margin-top:10px;line-height:1.7}
+
+.ref{border:1px solid #2a2724;padding:20px;background:#111;text-align:center}
+.ref input{width:100%;margin-top:14px;background:#000;border:1px solid #2a2724;color:#8a8279;font-family:inherit;font-size:10px;padding:11px;border-radius:2px}
+.ref button{margin-top:8px;width:100%;background:#f4f0e6;color:#0b0b0b;border:0;font-family:inherit;font-weight:700;font-size:10px;letter-spacing:.16em;padding:12px;cursor:pointer;border-radius:2px}
+
+footer{border-top:1px solid #2a2724;padding:24px 20px;display:flex;justify-content:space-between;gap:16px;font-size:9px;color:#6d665f;letter-spacing:.1em;line-height:1.9}
+footer b{color:#f4f0e6;display:block;letter-spacing:.2em;margin-bottom:6px}
+footer button{background:none;border:0;color:#d32b1f;font-family:inherit;font-size:9px;letter-spacing:.14em;cursor:pointer;padding:0;margin-top:6px;border-bottom:1px solid #d32b1f}
+
+.overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(5,4,4,.9);z-index:90;display:none;padding:16px;overflow:auto}
+.overlay.on{display:block}
+.modal{position:relative;background:#0b0b0b;border:1px solid #d32b1f;padding:26px 22px 18px;text-align:center;margin:40px auto 0;max-width:420px}
+.modal h3{font-family:'Anton',Impact,sans-serif;font-size:24px;line-height:.95;text-transform:uppercase;margin-bottom:10px}
+.modal p{font-size:11px;color:#8a8279;line-height:1.7}
+.modal input{width:100%;margin-top:16px;background:#000;border:1px solid #2a2724;color:#f4f0e6;font-family:inherit;font-size:12px;padding:12px;border-radius:2px}
+.modal .cta{width:100%;margin-top:8px;background:#d32b1f;color:#fff;border:0;font-family:inherit;font-weight:700;font-size:11px;letter-spacing:.16em;padding:13px;cursor:pointer;border-radius:2px}
+.modal .no{width:100%;background:none;color:#c9c2b8;border:1px solid #2a2724;font-family:inherit;font-size:9px;letter-spacing:.14em;padding:11px;margin-top:8px;cursor:pointer;border-radius:2px}
+.modal .no:hover{background:#f4f0e6;color:#0b0b0b;border-color:#f4f0e6}
+.x{position:absolute;top:8px;right:8px;width:26px;height:26px;background:none;border:1px solid #2a2724;color:#8a8279;font-family:inherit;font-size:12px;cursor:pointer;border-radius:2px;line-height:1}
+.x:hover{background:#d32b1f;color:#fff;border-color:#d32b1f}
+.code{margin-top:12px;font-size:10px;letter-spacing:.16em;color:#4cc26a}
+
+@media(max-width:560px){
+  .product{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .stat{border-right:0;border-bottom:1px solid #2a2724}
+  h2{font-size:30px}
+  .viewers{display:none}
+  footer{flex-direction:column}
+  .poster{margin:12px 12px 0}
+  .sec{padding:30px 16px}
+}
+</style>
+</head>
+<body>
+
+<div class="site" id="site">
+<div class="top"><span>INITIATE №<b id="ord">—</b></span><span id="dateline">—</span><span>RUNG <b>∞</b></span></div>
+<div class="ticker"><div>THE LADDER IS REAL ✦ YOUR HANDS ARE THE PROBLEM ✦ 214 BROTHERS ONLINE ✦ SAY THE VOW ✦ KEEP THEM EMPTY ✦ THE LADDER IS REAL ✦ YOUR HANDS ARE THE PROBLEM ✦ 214 BROTHERS ONLINE ✦ SAY THE VOW ✦ KEEP THEM EMPTY ✦ </div></div>
+
+<div class="nav">
+  <div class="brand anton">HANDS FULL OF <span>PENIS</span></div>
+  <div class="navr">
+    <div class="viewers"><span class="dot"></span><span id="viewers">214</span> BROTHERS ONLINE</div>
+    <button class="bag" id="bagBtn">BAG (0)</button>
+  </div>
+</div>
+
+<div class="cart" id="cart">
+  <div class="cart-head"><span>YOUR BAG</span><button id="closeCart">CLOSE ✕</button></div>
+  <div id="cartBody"><div class="cart-empty">Empty. Like a man who has not yet relapsed.</div></div>
+  <div class="ship" id="shipMsg">Add $60 more for free shipping</div>
+  <div class="shipbar"><i id="shipFill"></i></div>
+  <div class="cart-foot"><span>SUBTOTAL</span><b id="sub">$0</b></div>
+  <button class="checkout" id="checkout">CHECKOUT</button>
+</div>
+
+<div class="poster">
+  <div class="sky">
+    <svg viewBox="0 0 700 330" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="#d5cdbf">
+        <rect x="251" y="314" width="208" height="11"/><rect x="262" y="276" width="192" height="11"/>
+        <rect x="273" y="238" width="177" height="11"/><rect x="284" y="199" width="161" height="11"/>
+        <rect x="295" y="161" width="146" height="11"/><rect x="306" y="122" width="130" height="11"/>
+        <rect x="317" y="84" width="115" height="11"/><rect x="328" y="46" width="99" height="11"/>
+      </g>
+      <polygon points="244,330 258,330 336,20 324,20" fill="#e6dfd1"/>
+      <polygon points="462,330 476,330 436,20 424,20" fill="#e6dfd1"/>
+      <polygon points="0,330 118,330 244,238 208,206" fill="#e3b898"/>
+      <polygon points="96,330 214,330 330,160 296,134" fill="#eec7a6"/>
+    </svg>
+    <img class="hero-img" id="heroImg" alt="Two hands gripping a ladder against the sky. Text: you will never climb to heaven with your hands full of penis.">
+    <div class="stamp anton">STOP<br>MASTURBATION<br>NOW<span>THE ORDER OF THE EMPTY HANDS</span></div>
+    <div class="toast" id="toast"><b>BROTHER JOINED</b><span id="toastTxt"></span></div>
+  </div>
+</div>
+<div class="caption">THE LADDER. UNRETOUCHED. IT DOES NOT CARE ABOUT YOU.</div>
+
+<div class="sec">
+  <svg class="sigil" viewBox="0 0 40 40" fill="none" stroke="#d32b1f" stroke-width="1.4"><circle cx="20" cy="20" r="18.5"/><path d="M15 32V9M25 32V9M15 13h10M15 19h10M15 25h10"/></svg>
+  <div class="ch">CHAPTER I · THE DOCTRINE</div>
+  <h2 class="anton">The ladder is real.<br>Your hands are the problem.</h2>
+  <p>Every man is born at the bottom of a ladder that reaches heaven. Every time you jerk off, you lose a rung. Nobody knows how many rungs you get. Nobody has ever reached the top. But we know, with total certainty, that the man with a full hand is not climbing.</p>
+  <p>We are a community of quitters. Not quitters in the sad way — quitters in the <em>climbing</em> way. We wear the uniform so the world knows which side we're on.</p>
+  <blockquote class="verse">“You will never climb to heaven with your hands full of penis.”<cite>— THE FIRST TEXT</cite></blockquote>
+</div>
+
+<div class="stats">
+  <div class="stat"><b>412,908</b><i>RUNGS LOST<br>SINCE MONDAY</i></div>
+  <div class="stat"><b>0</b><i>MEN WHO MADE IT<br>TO THE TOP</i></div>
+  <div class="stat"><b>61,400</b><i>BROTHERS<br>IN THE ORDER</i></div>
+</div>
+
+<div class="sec">
+  <div class="ch">CHAPTER II · THE TENETS</div>
+  <h2 class="anton" style="font-size:28px">What we hold.</h2>
+  <ol class="tenets">
+    <li>We hold that the ladder exists, whether or not it is climbed.</li>
+    <li>We hold that luck is not given. It is kept, and it is spent.</li>
+    <li>We hold that a full hand is a closed hand, and a closed hand holds nothing.</li>
+    <li>We hold that the fall is not the sin. The excuse is the sin.</li>
+    <li>We hold that no brother climbs alone, and no brother is counted out.</li>
+    <li>We hold that the top has never been seen, and that this is not a reason to stop.</li>
+  </ol>
+</div>
+
+<div class="sec" style="padding-top:0">
+  <div class="ch">CHAPTER III · YOUR STANDING</div>
+  <h2 class="anton" style="font-size:28px">Where you are on the ladder.</h2>
+  <div class="rankbox">
+    <div class="ranknow">CURRENT STANDING</div>
+    <div class="rankname" id="rankName">SEEKER</div>
+    <div class="rankdays"><b id="days">0</b> DAYS SINCE THE LAST FALL</div>
+    <ul class="ladderlist" id="ladderList">
+      <li data-d="0"><span>SEEKER</span><span>0</span></li>
+      <li data-d="1"><span>INITIATE</span><span>1–2</span></li>
+      <li data-d="3"><span>KEEPER</span><span>3–6</span></li>
+      <li data-d="7"><span>CLIMBER</span><span>7–13</span></li>
+      <li data-d="14"><span>ASCENDANT</span><span>14–29</span></li>
+      <li data-d="30"><span>THE UNNAMED</span><span>30–59</span></li>
+      <li data-d="60"><span>THE QUIET</span><span>60+</span></li>
+    </ul>
+    <button
